@@ -1,0 +1,68 @@
+# Runs codes/02_scrape_committees_20261129.py on GitHub's servers, so the
+# committee websites are never contacted from your own IP address.
+# Written 2026-11-29.
+#
+# Each run: (1) refresh the author's committee snapshot with script 01 (used to
+# reuse text, no requests to committee sites), (2) continue listings, (3) continue
+# full text, (4) commit new data and the logs. Each step stops itself in time
+# and saves progress; the next run continues where it stopped.
+#
+# Start by hand: Actions tab -> "Scrape committees" -> Run workflow.
+# mode = test runs only the ~15-request access test and commits nothing.
+
+name: Scrape committees
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = access test only; full = listings + text"
+        type: choice
+        options: [test, full]
+        default: test
+  # schedule:                    # enabled after the first full run is checked
+  #   - cron: "17 */6 * * *"
+
+concurrency:                     # never two runs at once
+  group: scrape-committees
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Access test
+        if: inputs.mode == 'test'
+        run: uv run codes/02_scrape_committees_20261129.py test
+
+      - name: Author's committee snapshot (GitHub only)
+        if: inputs.mode != 'test'
+        run: python3 codes/01_download_congress_press_20261129.py --collection committee
+
+      - name: Listings (stops itself after 2.5 h)
+        if: inputs.mode != 'test'
+        run: timeout -s INT 150m uv run codes/02_scrape_committees_20261129.py listings || true
+
+      - name: Full text (stops itself after 2.75 h)
+        if: inputs.mode != 'test'
+        run: timeout -s INT 165m uv run codes/02_scrape_committees_20261129.py text || true
+
+      - name: Status
+        if: inputs.mode != 'test'
+        run: uv run codes/02_scrape_committees_20261129.py status
+
+      - name: Commit new data
+        if: inputs.mode != 'test'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data codes/logs
+          git diff --staged --quiet || git commit -m "Committee scrape $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
