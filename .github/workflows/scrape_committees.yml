@@ -29,6 +29,7 @@ concurrency:                     # never two runs at once
 
 permissions:
   contents: write
+  actions: write                 # lets a run start the next one
 
 jobs:
   scrape:
@@ -66,3 +67,25 @@ jobs:
           git add data codes/logs
           git diff --staged --quiet || git commit -m "Committee scrape $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
+
+      - name: Start the next run if work remains
+        if: inputs.mode != 'test'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          left=$(python3 - <<'PY'
+          import json, glob
+          from urllib.parse import urlparse
+          d = "data/raw_data/congress press/committee_scraped/"
+          progress = json.load(open(d + "_meta/listing_progress.json"))
+          blocked = set(json.load(open(d + "_meta/blocked_hosts.json"))) if glob.glob(d + "_meta/blocked_hosts.json") else set()
+          pages_left = 84 - len(progress)          # 84 committee press pages in python-statement
+          texts_left = sum(1 for f in glob.glob(d + "*/*.jsonl") for line in open(f)
+                           for r in [json.loads(line)]
+                           if r.get("text") is None and not r.get("text_error")
+                           and urlparse(r["url"]).netloc not in blocked)
+          print(pages_left + texts_left)
+          PY
+          )
+          echo "Work left: $left"
+          if [ "$left" -gt 0 ]; then gh workflow run scrape_committees.yml -f mode=full; fi
