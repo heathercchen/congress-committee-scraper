@@ -20,8 +20,8 @@ on:
         type: choice
         options: [test, full]
         default: test
-  # schedule:                    # enabled after the first full run is checked
-  #   - cron: "17 */6 * * *"
+  schedule:                      # every 6 hours until disabled
+    - cron: "17 */6 * * *"
 
 concurrency:                     # never two runs at once
   group: scrape-committees

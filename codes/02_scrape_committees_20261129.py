@@ -36,10 +36,11 @@ Sources
 Politeness
 ----------
 One request at a time; at least 3 s (+ random 0-1.5 s) between requests; robots.txt
-obeyed; on 429/503 wait 2 minutes and retry once; on 403 skip that site; stop the
+obeyed; on 429/503 wait 2 minutes and retry once; on 403 skip that site for good; stop the
 run after 3 blocked press pages in a row.
 
-Written: 2026-11-29. Revised 2026-11-29: Python <3.14 (lxml build issue on 3.15),
+Written: 2026-11-29. Revised 2026-11-30: sites that answer 403/429 are saved in
+_meta/blocked_hosts.json and never contacted again in later runs. Revised 2026-11-29: Python <3.14 (lxml build issue on 3.15),
 browser User-Agent as in python-statement (Senate sites refused the research UA),
 code slimmed (no page cache, fewer options).
 
@@ -80,6 +81,7 @@ OUT_DIR = PRESS_DIR / "committee_scraped"
 META_DIR = OUT_DIR / "_meta"
 UNDATED_FILE = OUT_DIR / "undated.jsonl"
 PROGRESS_FILE = META_DIR / "listing_progress.json"
+BLOCKED_FILE = META_DIR / "blocked_hosts.json"   # sites that refused us; never contacted again
 LOG_DIR = PROJECT_ROOT / "codes" / "logs"
 
 COMMITTEES_JSON_URL = ("https://raw.githubusercontent.com/dwillis/python-statement/"
@@ -105,7 +107,7 @@ class PoliteHTTP:
         self.session.headers["User-Agent"] = USER_AGENT
         self.last = 0.0
         self.robots = {}            # host -> RobotFileParser (or None if no robots.txt)
-        self.blocked = set()        # hosts that refused us
+        self.blocked = set(json.loads(BLOCKED_FILE.read_text())) if BLOCKED_FILE.exists() else set()
         self.counts = Counter()     # HTTP status codes seen
 
     def _pause(self):
@@ -144,7 +146,9 @@ class PoliteHTTP:
                 continue
             if resp.status_code in (403, 429, 503):
                 self.blocked.add(host)
-                log.warning(f"    {host} answered {resp.status_code}; skipping this site")
+                META_DIR.mkdir(parents=True, exist_ok=True)
+                BLOCKED_FILE.write_text(json.dumps(sorted(self.blocked), indent=1))
+                log.warning(f"    {host} answered {resp.status_code}; skipping this site from now on")
             return resp
 
 
@@ -486,7 +490,7 @@ def cmd_listings(args, http, scraper_cls, configs, committee_map):
     """Phase 1: titles, URLs and dates from every listing page of each press page."""
     store, progress = Store(), load_progress()
     names = [n for n in select_scrapers(configs, args.committee, args.scraper)
-             if progress.get(n, {}).get("status") not in ("done", "hit_cap")]
+             if progress.get(n, {}).get("status") not in ("done", "hit_cap", "blocked")]
     log.info(f"Listings: {len(names)} press pages to do; {len(store.records)} releases stored.")
     blocked_in_row = 0
     for i, name in enumerate(names, 1):
