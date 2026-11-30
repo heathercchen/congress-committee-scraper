@@ -1,0 +1,184 @@
+{
+ "hlig_majority": {
+  "items": 622,
+  "last_run": "2026-11-30T04:33:17Z",
+  "new": 622,
+  "pages": 52,
+  "status": "done"
+ },
+ "hlig_minority": {
+  "items": 617,
+  "last_run": "2026-11-30T04:46:22Z",
+  "new": 617,
+  "pages": 62,
+  "status": "done"
+ },
+ "hsag_majority": {
+  "items": 1625,
+  "last_run": "2026-11-30T05:00:26Z",
+  "new": 1625,
+  "pages": 163,
+  "status": "done"
+ },
+ "hsag_minority": {
+  "items": 1318,
+  "last_run": "2026-11-30T05:08:44Z",
+  "new": 1318,
+  "pages": 132,
+  "status": "done"
+ },
+ "hsap_majority": {
+  "items": 1397,
+  "last_run": "2026-11-30T05:18:27Z",
+  "new": 1397,
+  "pages": 140,
+  "status": "done"
+ },
+ "hsap_minority": {
+  "items": 2009,
+  "last_run": "2026-11-30T05:31:28Z",
+  "new": 1999,
+  "pages": 201,
+  "status": "done"
+ },
+ "hsas_majority": {
+  "items": 1565,
+  "last_run": "2026-11-30T05:43:07Z",
+  "new": 1565,
+  "pages": 105,
+  "status": "done"
+ },
+ "hsas_minority": {
+  "items": 1732,
+  "last_run": "2026-11-30T05:55:40Z",
+  "new": 1732,
+  "pages": 73,
+  "status": "done"
+ },
+ "hsba_majority": {
+  "items": 2865,
+  "last_run": "2026-11-30T06:14:05Z",
+  "new": 2865,
+  "pages": 287,
+  "status": "done"
+ },
+ "hsba_minority": {
+  "items": 2428,
+  "last_run": "2026-11-30T06:22:33Z",
+  "new": 2428,
+  "pages": 98,
+  "status": "done"
+ },
+ "hsbu_majority": {
+  "items": 751,
+  "last_run": "2026-11-30T06:27:02Z",
+  "new": 751,
+  "pages": 38,
+  "status": "done"
+ },
+ "hsbu_minority": {
+  "items": 776,
+  "last_run": "2026-11-30T06:34:13Z",
+  "new": 776,
+  "pages": 78,
+  "status": "done"
+ },
+ "hsed_majority": {
+  "items": 3654,
+  "last_run": "2026-11-30T06:57:10Z",
+  "new": 3654,
+  "pages": 366,
+  "status": "done"
+ },
+ "jcse_full": {
+  "items": 1707,
+  "last_run": "2026-11-30T04:42:24Z",
+  "new": 1706,
+  "pages": 143,
+  "status": "done"
+ },
+ "jsec_majority": {
+  "items": 580,
+  "last_run": "2026-11-30T04:50:12Z",
+  "new": 578,
+  "pages": 58,
+  "status": "blocked"
+ },
+ "jsec_minority": {
+  "items": 0,
+  "last_run": "2026-11-30T05:00:27Z",
+  "new": 0,
+  "pages": 0,
+  "status": "blocked"
+ },
+ "scnc_full": {
+  "items": 50,
+  "last_run": "2026-11-30T05:09:27Z",
+  "new": 50,
+  "pages": 9,
+  "status": "done"
+ },
+ "slet_full": {
+  "items": 16,
+  "last_run": "2026-11-30T05:18:39Z",
+  "new": 16,
+  "pages": 1,
+  "status": "done"
+ },
+ "slia_majority": {
+  "items": 449,
+  "last_run": "2026-11-30T05:36:25Z",
+  "new": 449,
+  "pages": 75,
+  "status": "done"
+ },
+ "slia_minority": {
+  "items": 741,
+  "last_run": "2026-11-30T05:50:55Z",
+  "new": 741,
+  "pages": 124,
+  "status": "done"
+ },
+ "slin_full": {
+  "items": 119,
+  "last_run": "2026-11-30T05:56:11Z",
+  "new": 119,
+  "pages": 6,
+  "status": "done"
+ },
+ "spag_majority": {
+  "items": 622,
+  "last_run": "2026-11-30T06:16:14Z",
+  "new": 613,
+  "pages": 32,
+  "status": "done"
+ },
+ "spag_minority": {
+  "items": 595,
+  "last_run": "2026-11-30T06:24:28Z",
+  "new": 318,
+  "pages": 30,
+  "status": "done"
+ },
+ "ssaf_majority": {
+  "items": 660,
+  "last_run": "2026-11-30T06:29:14Z",
+  "new": 657,
+  "pages": 33,
+  "status": "blocked"
+ },
+ "ssaf_minority": {
+  "items": 0,
+  "last_run": "2026-11-30T06:34:14Z",
+  "new": 0,
+  "pages": 0,
+  "status": "blocked"
+ },
+ "ssap_majority": {
+  "items": 791,
+  "last_run": "2026-11-30T06:59:51Z",
+  "new": 789,
+  "pages": 40,
+  "status": "done"
+ }
+}

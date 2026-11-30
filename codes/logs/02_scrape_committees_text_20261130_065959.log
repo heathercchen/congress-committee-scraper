@@ -1,0 +1,77 @@
+2026-11-30T06:59:59Z  command=text
+Text: 27308 releases to fetch (about 28.4 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+    www.indian.senate.gov answered 403; skipping this site
+  50/27308 done
+  100/27308 done
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/banner-2023-jer-blue.jpg
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/jec-report-20242.png
+  200/27308 done
+  250/27308 done
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/banner-2023-jer-blue.jpg
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/jec-report-20242.png
+  350/27308 done
+  400/27308 done
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/banner-2023-jer-blue.jpg
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/jec-report-20242.png
+  450/27308 done
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/banner-2023-jer-blue.jpg
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/jec-report-20242.png
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/banner-2023-jer-blue.jpg
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/jec-report-20242.png
+  500/27308 done
+  550/27308 done
+  600/27308 done
+  650/27308 done
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/banner-2023-jer-blue.jpg
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/jec-report-20242.png
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/banner-2023-jer-blue.jpg
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/jec-report-20242.png
+  700/27308 done
+  750/27308 done
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/banner-2023-jer-blue.jpg
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/jec-report-20242.png
+  800/27308 done
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/banner-2023-jer-blue.jpg
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/jec-report-20242.png
+  850/27308 done
+  900/27308 done
+  950/27308 done
+  1000/27308 done
+  1050/27308 done
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/banner-2023-jer-blue.jpg
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/jec-report-20242.png
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/banner-2023-jer-blue.jpg
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/jec-report-20242.png
+  1100/27308 done
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/banner-2023-jer-blue.jpg
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/jec-report-20242.png
+  1150/27308 done
+  1200/27308 done
+  1250/27308 done
+  1300/27308 done
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/banner-2023-jer-blue.jpg
+blocked non-public image url: https://jec-testing.senate.gov/public/vendor/_skins/jec-2024-rep/images/jec-report-20242.png
+  1350/27308 done
+  1400/27308 done
+  1450/27308 done
+  1600/27308 done
+  1700/27308 done
+  1750/27308 done
+  1800/27308 done
+  1850/27308 done
+  1900/27308 done
+  1950/27308 done
+  2000/27308 done
+  2050/27308 done
+  2100/27308 done
+  2150/27308 done
+  2200/27308 done
+  2250/27308 done
+  2300/27308 done
+  2350/27308 done
+  2450/27308 done
+  2500/27308 done
+  2550/27308 done
+  2600/27308 done
+Stopped. Progress is saved; rerun the same command to continue.
