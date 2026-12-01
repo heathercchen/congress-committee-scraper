@@ -90,6 +90,76 @@
   "pages": 366,
   "status": "done"
  },
+ "hsed_minority": {
+  "items": 3237,
+  "last_run": "2026-11-30T22:35:39Z",
+  "new": 3236,
+  "pages": 162,
+  "status": "done"
+ },
+ "hsfa_majority": {
+  "items": 1029,
+  "last_run": "2026-11-30T22:46:33Z",
+  "new": 1029,
+  "pages": 103,
+  "status": "done"
+ },
+ "hsfa_minority": {
+  "items": 3416,
+  "last_run": "2026-11-30T23:09:08Z",
+  "new": 3416,
+  "pages": 342,
+  "status": "done"
+ },
+ "hsgo_majority": {
+  "items": 3936,
+  "last_run": "2026-11-30T23:36:45Z",
+  "new": 3936,
+  "pages": 394,
+  "status": "done"
+ },
+ "hsgo_minority": {
+  "items": 4143,
+  "last_run": "2026-11-30T23:58:16Z",
+  "new": 4143,
+  "pages": 208,
+  "status": "done"
+ },
+ "hsha_majority": {
+  "items": 948,
+  "last_run": "2026-12-01T00:07:04Z",
+  "new": 947,
+  "pages": 95,
+  "status": "done"
+ },
+ "hsha_minority": {
+  "items": 531,
+  "last_run": "2026-12-01T00:11:46Z",
+  "new": 531,
+  "pages": 54,
+  "status": "done"
+ },
+ "hshm_majority": {
+  "items": 1614,
+  "last_run": "2026-12-01T00:28:19Z",
+  "new": 1614,
+  "pages": 81,
+  "status": "done"
+ },
+ "hshm_minority": {
+  "items": 956,
+  "last_run": "2026-12-01T00:43:36Z",
+  "new": 956,
+  "pages": 48,
+  "status": "done"
+ },
+ "hsif_majority": {
+  "items": 9,
+  "last_run": "2026-12-01T00:51:23Z",
+  "new": 9,
+  "pages": 1,
+  "status": "done"
+ },
  "jcse_full": {
   "items": 1707,
   "last_run": "2026-11-30T04:42:24Z",
@@ -179,6 +249,69 @@
   "last_run": "2026-11-30T06:59:51Z",
   "new": 789,
   "pages": 40,
+  "status": "done"
+ },
+ "ssap_minority": {
+  "items": 1268,
+  "last_run": "2026-11-30T22:39:49Z",
+  "new": 1253,
+  "pages": 64,
+  "status": "done"
+ },
+ "ssas_full": {
+  "items": 298,
+  "last_run": "2026-11-30T22:47:34Z",
+  "new": 298,
+  "pages": 15,
+  "status": "done"
+ },
+ "ssbk_majority": {
+  "items": 939,
+  "last_run": "2026-11-30T23:12:14Z",
+  "new": 939,
+  "pages": 47,
+  "status": "done"
+ },
+ "ssbk_minority": {
+  "items": 2612,
+  "last_run": "2026-11-30T23:45:07Z",
+  "new": 2603,
+  "pages": 131,
+  "status": "done"
+ },
+ "ssbu_majority": {
+  "items": 1227,
+  "last_run": "2026-12-01T00:01:06Z",
+  "new": 1227,
+  "pages": 41,
+  "status": "done"
+ },
+ "ssbu_minority": {
+  "items": 525,
+  "last_run": "2026-12-01T00:08:20Z",
+  "new": 519,
+  "pages": 18,
+  "status": "done"
+ },
+ "sscm_majority": {
+  "items": 1818,
+  "last_run": "2026-12-01T00:23:09Z",
+  "new": 1815,
+  "pages": 182,
+  "status": "done"
+ },
+ "sscm_minority": {
+  "items": 1960,
+  "last_run": "2026-12-01T00:40:25Z",
+  "new": 1960,
+  "pages": 196,
+  "status": "done"
+ },
+ "sseg_majority": {
+  "items": 2918,
+  "last_run": "2026-12-01T00:51:14Z",
+  "new": 2918,
+  "pages": 117,
   "status": "done"
  }
 }

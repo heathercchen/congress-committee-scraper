@@ -1,0 +1,59 @@
+2026-12-01T00:55:28Z  command=text
+Text: 58041 releases to fetch (about 60.5 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  100/58041 done
+  150/58041 done
+  200/58041 done
+  250/58041 done
+    www.banking.senate.gov answered 403; skipping this site from now on
+  300/58041 done
+  350/58041 done
+blocked non-public image url: http://www.budget.testing.senate.gov/imo/media/image/expired.png
+blocked non-public image url: http://www.budget.testing.senate.gov/imo/media/image/expired.png
+  450/58041 done
+  500/58041 done
+  600/58041 done
+  650/58041 done
+  700/58041 done
+blocked non-public image url: http://www.budget.testing.senate.gov/imo/media/image/FEDNEWSRADIO1.png
+blocked non-public image url: http://www.budget.testing.senate.gov/imo/media/image/FEDNEWSRADIO1.png
+  750/58041 done
+  800/58041 done
+  850/58041 done
+  900/58041 done
+  950/58041 done
+  1000/58041 done
+  1050/58041 done
+  1100/58041 done
+  1150/58041 done
+  1200/58041 done
+  1250/58041 done
+  1350/58041 done
+  1400/58041 done
+  1450/58041 done
+  1550/58041 done
+  1600/58041 done
+  1650/58041 done
+  1750/58041 done
+  1800/58041 done
+  1850/58041 done
+  1900/58041 done
+  1950/58041 done
+  2000/58041 done
+  2050/58041 done
+  2100/58041 done
+  2150/58041 done
+  2250/58041 done
+error while fetching: http://143.228.244.13/wp-content/uploads/2013/06/image002.jpg refer: https://oversight.house.gov/release/12950/
+error while fetching: http://143.228.244.13/wp-content/uploads/2013/06/image002.jpg refer: https://oversight.house.gov/release/12950/
+  2350/58041 done
+  2400/58041 done
+  2450/58041 done
+  2500/58041 done
+  2600/58041 done
+  2650/58041 done
+  2700/58041 done
+  2750/58041 done
+  2800/58041 done
+  2850/58041 done
+Stopped. Progress is saved; rerun the same command to continue.
