@@ -1,0 +1,53 @@
+2026-12-01T17:16:35Z  command=text
+Text: 90152 releases to fetch (about 93.9 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/90152 done
+  100/90152 done
+  150/90152 done
+  250/90152 done
+  300/90152 done
+  350/90152 done
+  400/90152 done
+  450/90152 done
+  500/90152 done
+  550/90152 done
+  650/90152 done
+  700/90152 done
+error while fetching: http://143.228.244.13/wp-content/uploads/2013/12/Budget-graph.png refer: https://oversight.house.gov/release/budget-deal-contains-billions-federal-retirement-reform/
+error while fetching: http://143.228.244.13/wp-content/uploads/2013/12/Budget-graph.png refer: https://oversight.house.gov/release/budget-deal-contains-billions-federal-retirement-reform/
+  800/90152 done
+  850/90152 done
+  900/90152 done
+  950/90152 done
+  1000/90152 done
+  1050/90152 done
+  1100/90152 done
+  1150/90152 done
+  1200/90152 done
+  1250/90152 done
+  1350/90152 done
+  1400/90152 done
+  1450/90152 done
+  1500/90152 done
+  1550/90152 done
+  1600/90152 done
+  1650/90152 done
+  1750/90152 done
+  1800/90152 done
+  1900/90152 done
+  1950/90152 done
+  2000/90152 done
+  2050/90152 done
+  2100/90152 done
+  2150/90152 done
+  2200/90152 done
+  2250/90152 done
+  2300/90152 done
+  2400/90152 done
+  2450/90152 done
+  2550/90152 done
+  2600/90152 done
+  2650/90152 done
+  2700/90152 done
+  2750/90152 done
+Stopped. Progress is saved; rerun the same command to continue.
