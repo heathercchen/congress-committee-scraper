@@ -1,0 +1,57 @@
+2026-12-01T12:01:01Z  command=text
+Text: 92652 releases to fetch (about 96.5 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/92652 done
+  150/92652 done
+  200/92652 done
+  250/92652 done
+    www.appropriations.senate.gov answered 403; skipping this site from now on
+  300/92652 done
+  350/92652 done
+  400/92652 done
+  450/92652 done
+  500/92652 done
+  550/92652 done
+  650/92652 done
+  700/92652 done
+  750/92652 done
+  800/92652 done
+  850/92652 done
+  900/92652 done
+  950/92652 done
+  1000/92652 done
+  1050/92652 done
+  1100/92652 done
+  1150/92652 done
+  1200/92652 done
+  1250/92652 done
+  1300/92652 done
+  1350/92652 done
+  1400/92652 done
+  1450/92652 done
+  1500/92652 done
+  1550/92652 done
+  1600/92652 done
+  1650/92652 done
+  1700/92652 done
+  1750/92652 done
+  1800/92652 done
+  1850/92652 done
+  1900/92652 done
+  1950/92652 done
+  2000/92652 done
+  2050/92652 done
+  2100/92652 done
+  2150/92652 done
+  2200/92652 done
+  2250/92652 done
+  2300/92652 done
+  2400/92652 done
+  2450/92652 done
+  2500/92652 done
+  2550/92652 done
+  2600/92652 done
+  2650/92652 done
+  2700/92652 done
+  2750/92652 done
+Stopped. Progress is saved; rerun the same command to continue.
