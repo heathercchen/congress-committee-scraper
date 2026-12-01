@@ -35,11 +35,14 @@ Sources
 
 Politeness
 ----------
-One request at a time; at least 3 s (+ random 0-1.5 s) between requests; robots.txt
+One request at a time; at least 3 s (+ random 0-1.5 s) between requests and at least
+10 s between requests to the same site; text requests rotate across sites; robots.txt
 obeyed; on 429/503 wait 2 minutes and retry once; on 403 skip that site for good; stop the
 run after 3 blocked press pages in a row.
 
-Written: 2026-11-29. Revised 2026-11-30: sites that answer 403/429 are saved in
+Written: 2026-11-29. Revised 2026-12-01: at least 10 s between requests to the
+same site, and the text step rotates across sites (Senate Banking refused us after
+many consecutive requests). Revised 2026-11-30: sites that answer 403/429 are saved in
 _meta/blocked_hosts.json and never contacted again in later runs. Revised 2026-11-29: Python <3.14 (lxml build issue on 3.15),
 browser User-Agent as in python-statement (Senate sites refused the research UA),
 code slimmed (no page cache, fewer options).
@@ -64,6 +67,7 @@ import time
 import types
 import urllib.robotparser
 from collections import Counter
+from itertools import zip_longest
 from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
@@ -90,7 +94,8 @@ COMMITTEES_JSON_URL = ("https://raw.githubusercontent.com/dwillis/python-stateme
 # Same User-Agent python-statement sends (python_statement/scraper.py, open_html).
 USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36")
-DELAY = 3.0             # seconds between requests, plus random 0-1.5 s
+DELAY = 3.0             # seconds between any two requests, plus random 0-1.5 s
+HOST_DELAY = 10.0       # seconds between two requests to the same site
 MAX_PAGES = 500         # author's default for committees (backfill.py line 44)
 MAX_BLOCKED_IN_ROW = 3
 
@@ -106,20 +111,23 @@ class PoliteHTTP:
         self.session = requests.Session()
         self.session.headers["User-Agent"] = USER_AGENT
         self.last = 0.0
+        self.last_by_host = {}      # host -> time of last request
         self.robots = {}            # host -> RobotFileParser (or None if no robots.txt)
         self.blocked = set(json.loads(BLOCKED_FILE.read_text())) if BLOCKED_FILE.exists() else set()
         self.counts = Counter()     # HTTP status codes seen
 
-    def _pause(self):
-        wait = self.last + DELAY + random.uniform(0, 1.5) - time.monotonic()
+    def _pause(self, host):
+        now = time.monotonic()
+        wait = max(self.last + DELAY + random.uniform(0, 1.5),
+                   self.last_by_host.get(host, 0.0) + HOST_DELAY) - now
         if wait > 0:
             time.sleep(wait)
-        self.last = time.monotonic()
+        self.last = self.last_by_host[host] = time.monotonic()
 
     def _allowed(self, url):
         p = urlparse(url)
         if p.netloc not in self.robots:
-            self._pause()
+            self._pause(p.netloc)
             r = self.session.get(f"{p.scheme}://{p.netloc}/robots.txt", timeout=30)
             rp = None
             if r.status_code == 200:
@@ -137,7 +145,7 @@ class PoliteHTTP:
         if not self._allowed(url):
             raise requests.exceptions.ConnectionError(f"robots.txt disallows {url}")
         for attempt in (1, 2):
-            self._pause()
+            self._pause(host)
             resp = self.session.get(url, timeout=30)
             self.counts[resp.status_code] += 1
             if resp.status_code in (429, 503) and attempt == 1:
@@ -537,7 +545,12 @@ def cmd_text(args, http, configs, committee_map):
             r["text"] = author[r["url"]]["text"]
             r["text_source"] = "author_congress_press"
             store.changed(r, file_key(r))
-    todo = [r for r in todo if r.get("text") is None][: args.limit or None]
+    todo = [r for r in todo if r.get("text") is None]
+    # Rotate across sites (one release per site in turn) so no site gets many requests in a row.
+    by_host = {}
+    for r in todo:
+        by_host.setdefault(urlparse(r["url"]).netloc, []).append(r)
+    todo = [r for group in zip_longest(*by_host.values()) for r in group if r][: args.limit or None]
     log.info(f"Text: {len(todo)} releases to fetch (about {len(todo) * (DELAY + 0.75) / 3600:.1f} hours).")
 
     try:
