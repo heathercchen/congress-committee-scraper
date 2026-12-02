@@ -1,0 +1,76 @@
+2026-12-02T03:47:41Z  command=text
+Text: 85119 releases to fetch (about 88.7 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/85119 done
+  100/85119 done
+  150/85119 done
+  200/85119 done
+  250/85119 done
+  300/85119 done
+  350/85119 done
+  400/85119 done
+  450/85119 done
+  500/85119 done
+  550/85119 done
+  600/85119 done
+  650/85119 done
+  750/85119 done
+  800/85119 done
+  850/85119 done
+  900/85119 done
+  950/85119 done
+  1000/85119 done
+  1050/85119 done
+  1100/85119 done
+  1150/85119 done
+  1200/85119 done
+  1250/85119 done
+  1350/85119 done
+  1400/85119 done
+  1450/85119 done
+  1500/85119 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/image.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/image-1.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/image-2-1024x577.png
+  1650/85119 done
+  1700/85119 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/image-7.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/image-3.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/image-4.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/image-6.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/image-1.jpeg
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/image-3.jpeg
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/image-5.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/image-2.jpeg
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/image.jpeg
+  1750/85119 done
+  1800/85119 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/fdccce0c-a819-a035-8b92-93d4e91cb881-1024x570.png
+  1900/85119 done
+  1950/85119 done
+  2000/85119 done
+  2050/85119 done
+  2100/85119 done
+  2150/85119 done
+  2200/85119 done
+  2250/85119 done
+  2300/85119 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/Unknown.jpeg
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/Unknown-1.jpeg
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/Unknown-1-1.jpeg
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/Unknown-2.jpeg
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/Unknown-1-2.jpeg
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/Unknown-2-1.jpeg
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/Unknown-3.jpeg
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/Unknown-4.jpeg
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/12/Unknown-5.jpeg
+  2350/85119 done
+  2400/85119 done
+  2450/85119 done
+  2500/85119 done
+  2550/85119 done
+  2600/85119 done
+  2650/85119 done
+  2700/85119 done
+  2750/85119 done
+Stopped. Progress is saved; rerun the same command to continue.
