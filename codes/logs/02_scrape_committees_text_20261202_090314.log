@@ -1,0 +1,66 @@
+2026-12-02T09:03:14Z  command=text
+Text: 82689 releases to fetch (about 86.1 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+blocked non-public image url: https://homeland8/wp-content/uploads/2020/03/Capture.png
+  50/82689 done
+  100/82689 done
+  150/82689 done
+  200/82689 done
+  250/82689 done
+  300/82689 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2020/03/Capture-1.png
+  350/82689 done
+  400/82689 done
+  450/82689 done
+  500/82689 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2020/03/Screen-Shot-2020-03-27-at-10.28.43-AM.png
+  550/82689 done
+  600/82689 done
+  650/82689 done
+  700/82689 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2020/09/download.png
+  750/82689 done
+  800/82689 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2020/09/washington-examiner-3.jpg
+  850/82689 done
+  900/82689 done
+  950/82689 done
+  1000/82689 done
+  1050/82689 done
+  1100/82689 done
+  1150/82689 done
+  1200/82689 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2020/07/border-pic-final-1.png
+  1250/82689 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2020/07/border-pic-final.png
+  1300/82689 done
+  1350/82689 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2020/07/Unknown-1.jpeg
+  1400/82689 done
+  1450/82689 done
+  1500/82689 done
+  1550/82689 done
+  1600/82689 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2020/01/cnn-1.png
+  1650/82689 done
+  1700/82689 done
+  1850/82689 done
+  1900/82689 done
+  1950/82689 done
+  2000/82689 done
+  2050/82689 done
+  2100/82689 done
+  2150/82689 done
+  2200/82689 done
+  2250/82689 done
+  2300/82689 done
+  2350/82689 done
+  2400/82689 done
+  2450/82689 done
+  2500/82689 done
+  2550/82689 done
+  2600/82689 done
+  2650/82689 done
+  2700/82689 done
+  2750/82689 done
+Stopped. Progress is saved; rerun the same command to continue.
