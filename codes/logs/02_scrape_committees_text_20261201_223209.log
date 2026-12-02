@@ -1,0 +1,67 @@
+2026-12-01T22:32:09Z  command=text
+Text: 87637 releases to fetch (about 91.3 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/87637 done
+  150/87637 done
+error while fetching: http://143.228.244.13/wp-content/uploads/2015/04/gao-savings1.png refer: https://oversight.house.gov/release/hearing-wrap-identifying-duplicative-redundant-programs-within-federal-government/
+error while fetching: http://143.228.244.13/wp-content/uploads/2015/04/gao-savings1.png refer: https://oversight.house.gov/release/hearing-wrap-identifying-duplicative-redundant-programs-within-federal-government/
+  200/87637 done
+  250/87637 done
+  300/87637 done
+  350/87637 done
+  400/87637 done
+  450/87637 done
+  500/87637 done
+  550/87637 done
+  600/87637 done
+  650/87637 done
+  750/87637 done
+  800/87637 done
+  850/87637 done
+  900/87637 done
+  950/87637 done
+  1000/87637 done
+  1050/87637 done
+  1100/87637 done
+  1150/87637 done
+  1200/87637 done
+  1250/87637 done
+  1300/87637 done
+  1400/87637 done
+  1450/87637 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/11/image-1-1024x570.png
+  1500/87637 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/11/image-2.png
+  1600/87637 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/11/image-3-1024x424.png
+  1650/87637 done
+  1700/87637 done
+  1750/87637 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/11/image.png
+  1800/87637 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/10/image-1024x582.png
+  1900/87637 done
+  1950/87637 done
+  2000/87637 done
+  2050/87637 done
+  2100/87637 done
+  2150/87637 done
+  2200/87637 done
+  2300/87637 done
+  2350/87637 done
+  2400/87637 done
+  2450/87637 done
+  2500/87637 done
+  2550/87637 done
+  2600/87637 done
+  2650/87637 done
+  2700/87637 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/09/Screenshot-2025-09-26-at-11.41.54-AM-1024x574.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/09/Screenshot-2025-09-26-at-11.42.15-AM-1-1024x572.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/09/Screenshot-2025-09-26-at-11.42.32-AM-1024x571.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/09/Screenshot-2025-09-26-at-11.42.58-AM-1024x570.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/09/Screenshot-2025-09-26-at-11.43.18-AM-1024x572.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2025/09/Screenshot-2025-09-26-at-11.43.37-AM-1024x574.png
+  2750/87637 done
+  2800/87637 done
+Stopped. Progress is saved; rerun the same command to continue.
