@@ -1,0 +1,81 @@
+2026-12-02T14:18:50Z  command=text
+Text: 80260 releases to fetch (about 83.6 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/80260 done
+  100/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2020/05/Capture.png
+  150/80260 done
+  200/80260 done
+  250/80260 done
+  350/80260 done
+  400/80260 done
+  450/80260 done
+  500/80260 done
+  550/80260 done
+  600/80260 done
+fromstring() returned an invalid string: ...
+  650/80260 done
+  700/80260 done
+  750/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/09/cnn-pic.png
+  850/80260 done
+  900/80260 done
+  950/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/09/Capture-1.png
+  1000/80260 done
+  1050/80260 done
+  1100/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/09/rogers.png
+  1150/80260 done
+  1200/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/09/Capture-2.png
+  1250/80260 done
+  1300/80260 done
+  1400/80260 done
+  1450/80260 done
+  1500/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/12/Capture.png
+  1550/80260 done
+  1600/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/05/fact-sheet-2019-04-01.png
+  1650/80260 done
+  1700/80260 done
+  1750/80260 done
+  1800/80260 done
+  1900/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/04/3.12.19-walls-work-pocket-card.png
+  1950/80260 done
+  2000/80260 done
+  2050/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/04/4.10.19-border-crisis-numbers.png
+  2100/80260 done
+  2150/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/04/Rogers-Wreath.jpg
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/04/DJ4A8023.jpg
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/04/DJ4A7466.jpg
+  2200/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/04/p-2.png
+  2250/80260 done
+  2300/80260 done
+  2350/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/11/IMG_1235-1.jpg
+  2450/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/11/fox.png
+  2500/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/11/rogers-at-wall-crop.jpg
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/11/bishop-rogers-and-smith-demo.jpg
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/11/IMG_0661.jpg
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/11/walberg-construction-.jpg
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/11/IMG_1345.jpg
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/11/IMG_1235-2.jpg
+  2550/80260 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/11/1-resize.jpg
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/11/2-resize.jpg
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/11/3-resise.jpg
+  2600/80260 done
+  2650/80260 done
+  2700/80260 done
+  2750/80260 done
+  2800/80260 done
+  2850/80260 done
+Stopped. Progress is saved; rerun the same command to continue.
