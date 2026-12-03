@@ -1,0 +1,64 @@
+2026-12-03T00:50:07Z  command=text
+Text: 75222 releases to fetch (about 78.4 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/75222 done
+  100/75222 done
+  150/75222 done
+  200/75222 done
+  250/75222 done
+  350/75222 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/10/cyberscoop-speech.jpg
+  400/75222 done
+  450/75222 done
+  500/75222 done
+  550/75222 done
+  600/75222 done
+  650/75222 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/10/1.png
+  700/75222 done
+  750/75222 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/06/1.png
+  850/75222 done
+  900/75222 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/06/1-1.png
+  950/75222 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/06/may-graph.png
+  1000/75222 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/06/6.11.19-floor-speech-minibus.png
+  1050/75222 done
+  1100/75222 done
+  1150/75222 done
+  1200/75222 done
+  1250/75222 done
+  1300/75222 done
+  1400/75222 done
+  1450/75222 done
+  1500/75222 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/06/rogers.jpg
+  1550/75222 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/07/06-25-19-at-10-17-51-2.jpg
+  1600/75222 done
+  1650/75222 done
+  1700/75222 done
+  1750/75222 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/07/the-hill.png
+  1800/75222 done
+  1900/75222 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2019/07/7.11-ndaa.png
+  1950/75222 done
+  2000/75222 done
+  2050/75222 done
+  2100/75222 done
+  2150/75222 done
+  2200/75222 done
+  2250/75222 done
+  2300/75222 done
+  2350/75222 done
+  2400/75222 done
+  2450/75222 done
+  2500/75222 done
+  2550/75222 done
+  2650/75222 done
+  2700/75222 done
+  2750/75222 done
+Stopped. Progress is saved; rerun the same command to continue.
