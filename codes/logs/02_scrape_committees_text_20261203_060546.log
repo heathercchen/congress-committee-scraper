@@ -1,0 +1,85 @@
+2026-12-03T06:05:46Z  command=text
+Text: 72766 releases to fetch (about 75.8 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/72766 done
+  100/72766 done
+  150/72766 done
+  200/72766 done
+  250/72766 done
+  300/72766 done
+  350/72766 done
+  400/72766 done
+  450/72766 done
+  500/72766 done
+  550/72766 done
+  600/72766 done
+  650/72766 done
+  700/72766 done
+  750/72766 done
+  800/72766 done
+  850/72766 done
+  900/72766 done
+  1000/72766 done
+  1050/72766 done
+  1100/72766 done
+  1200/72766 done
+  1250/72766 done
+  1300/72766 done
+  1400/72766 done
+  1450/72766 done
+  1500/72766 done
+  1600/72766 done
+  1650/72766 done
+fromstring() returned an invalid string: 
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+...
+fromstring() returned an invalid string: 
+	
+	
+	
+	
+
+	
+
+	
+		
+	
+...
+fromstring() returned an invalid string: 
+	
+	
+	
+	
+
+	
+
+	
+		
+	
+...
+  1700/72766 done
+  1800/72766 done
+  1850/72766 done
+  1900/72766 done
+  2000/72766 done
+  2050/72766 done
+  2100/72766 done
+  2200/72766 done
+  2250/72766 done
+  2300/72766 done
+  2400/72766 done
+  2450/72766 done
+  2500/72766 done
+  2600/72766 done
+  2650/72766 done
+  2700/72766 done
+Stopped. Progress is saved; rerun the same command to continue.
