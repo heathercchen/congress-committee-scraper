@@ -1,0 +1,55 @@
+2026-12-04T13:41:58Z  command=text
+Text: 59315 releases to fetch (about 61.8 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/59315 done
+  100/59315 done
+  200/59315 done
+  250/59315 done
+  300/59315 done
+  350/59315 done
+  450/59315 done
+  500/59315 done
+  550/59315 done
+  600/59315 done
+  700/59315 done
+  750/59315 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2021/10/SS-11.png
+  800/59315 done
+  850/59315 done
+  900/59315 done
+  950/59315 done
+  1000/59315 done
+  1100/59315 done
+  1150/59315 done
+  1200/59315 done
+  1250/59315 done
+  1350/59315 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2021/03/KatkoPresser-1.jpg
+  1400/59315 done
+  1450/59315 done
+  1500/59315 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2021/03/Screen-Shot-2021-03-15-at-4.14.39-PM.png
+  1600/59315 done
+  1650/59315 done
+  1700/59315 done
+  1750/59315 done
+  1800/59315 done
+  1850/59315 done
+  1900/59315 done
+  2000/59315 done
+  2050/59315 done
+  2100/59315 done
+  2150/59315 done
+  2250/59315 done
+  2350/59315 done
+  2400/59315 done
+  2450/59315 done
+  2500/59315 done
+  2600/59315 done
+  2700/59315 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2021/07/504A8610.jpg
+  2750/59315 done
+  2800/59315 done
+  2850/59315 done
+  2950/59315 done
+Stopped. Progress is saved; rerun the same command to continue.
