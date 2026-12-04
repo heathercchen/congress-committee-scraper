@@ -1,0 +1,55 @@
+2026-12-04T18:57:50Z  command=text
+Text: 56805 releases to fetch (about 59.2 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/56805 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2021/07/SS-8.1.png
+blocked non-public image url: https://homeland8/wp-content/uploads/2021/07/SS-8.2.png
+  100/56805 done
+  150/56805 done
+  200/56805 done
+  300/56805 done
+  400/56805 done
+  450/56805 done
+  500/56805 done
+  550/56805 done
+  650/56805 done
+  750/56805 done
+  800/56805 done
+  850/56805 done
+  900/56805 done
+  1000/56805 done
+  1100/56805 done
+  1150/56805 done
+  1200/56805 done
+  1250/56805 done
+  1350/56805 done
+  1450/56805 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2021/06/Katko-NYPD-Roundtable-2.jpg
+blocked non-public image url: https://homeland8/wp-content/uploads/2021/06/roundtable-5.jpg
+  1500/56805 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2021/06/Katko-NYPD-Roundtable-1.jpg
+  1550/56805 done
+  1600/56805 done
+  1700/56805 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2021/06/Gowdy.png
+  1800/56805 done
+  1850/56805 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2021/06/title-42.png
+  1900/56805 done
+  1950/56805 done
+  2050/56805 done
+  2150/56805 done
+  2200/56805 done
+  2250/56805 done
+  2300/56805 done
+  2400/56805 done
+  2500/56805 done
+  2550/56805 done
+  2600/56805 done
+  2650/56805 done
+  2750/56805 done
+  2850/56805 done
+  2900/56805 done
+  2950/56805 done
+  3000/56805 done
+Stopped. Progress is saved; rerun the same command to continue.
