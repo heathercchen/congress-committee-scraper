@@ -1,0 +1,66 @@
+2026-12-04T03:10:28Z  command=text
+Text: 64251 releases to fetch (about 66.9 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/64251 done
+  100/64251 done
+  150/64251 done
+  250/64251 done
+  300/64251 done
+  350/64251 done
+  400/64251 done
+  450/64251 done
+  500/64251 done
+  550/64251 done
+  600/64251 done
+  650/64251 done
+  700/64251 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/08/fox-news-rundown.png
+  750/64251 done
+  800/64251 done
+  850/64251 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/08/july-SS-2.png
+  900/64251 done
+  950/64251 done
+  1000/64251 done
+  1050/64251 done
+  1100/64251 done
+  1150/64251 done
+  1200/64251 done
+  1300/64251 done
+  1350/64251 done
+  1400/64251 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/03/Unknown.jpeg
+  1500/64251 done
+  1550/64251 done
+  1650/64251 done
+  1700/64251 done
+  1750/64251 done
+  1850/64251 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/04/march-ss-1.png
+  1900/64251 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/04/29eb22c8-e91f-065d-0b0b-951495b9cf7a.png
+  1950/64251 done
+  2000/64251 done
+  2050/64251 done
+  2100/64251 done
+  2200/64251 done
+  2250/64251 done
+  2300/64251 done
+  2350/64251 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/09/aug-SS-1.png
+  2400/64251 done
+  2450/64251 done
+  2500/64251 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/06/Unknown.jpeg
+  2550/64251 done
+  2600/64251 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/06/Unknown-2.jpeg
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/06/Unknown-1-1.jpeg
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/06/Unknown-2-1.jpeg
+  2650/64251 done
+  2700/64251 done
+  2750/64251 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/06/may-ss.png
+  2800/64251 done
+  2850/64251 done
+Stopped. Progress is saved; rerun the same command to continue.
