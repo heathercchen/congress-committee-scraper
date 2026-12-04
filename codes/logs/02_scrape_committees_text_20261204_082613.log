@@ -1,0 +1,59 @@
+2026-12-04T08:26:13Z  command=text
+Text: 61751 releases to fetch (about 64.3 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/61751 done
+  100/61751 done
+  150/61751 done
+  200/61751 done
+  250/61751 done
+  300/61751 done
+  350/61751 done
+  400/61751 done
+  500/61751 done
+  550/61751 done
+  600/61751 done
+  650/61751 done
+  700/61751 done
+  750/61751 done
+  800/61751 done
+  900/61751 done
+    appropriations.house.gov answered 403; skipping this site from now on
+  950/61751 done
+  1000/61751 done
+  1050/61751 done
+  1100/61751 done
+  1150/61751 done
+  1200/61751 done
+  1250/61751 done
+  1300/61751 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/10/MicrosoftTeams-image-4.png
+  1400/61751 done
+  1450/61751 done
+  1500/61751 done
+  1550/61751 done
+  1650/61751 done
+  1700/61751 done
+  1800/61751 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/11/Copy-of-Copy-of-record-breaking-crisis-.png
+  1850/61751 done
+  1900/61751 done
+  1950/61751 done
+  2000/61751 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/07/Picture1.png
+  2050/61751 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/07/waiver-video.png
+  2100/61751 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2022/07/martha-hit.png
+  2150/61751 done
+  2200/61751 done
+  2300/61751 done
+  2350/61751 done
+  2400/61751 done
+  2450/61751 done
+  2550/61751 done
+  2600/61751 done
+  2700/61751 done
+  2750/61751 done
+  2800/61751 done
+  2850/61751 done
+Stopped. Progress is saved; rerun the same command to continue.
