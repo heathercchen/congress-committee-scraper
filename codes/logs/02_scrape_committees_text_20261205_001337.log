@@ -1,0 +1,83 @@
+2026-12-05T00:13:37Z  command=text
+Text: 54251 releases to fetch (about 56.5 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/54251 done
+  100/54251 done
+  150/54251 done
+  200/54251 done
+  300/54251 done
+  350/54251 done
+  400/54251 done
+  450/54251 done
+  500/54251 done
+  550/54251 done
+  650/54251 done
+  700/54251 done
+  750/54251 done
+  800/54251 done
+  850/54251 done
+  900/54251 done
+  1000/54251 done
+  1050/54251 done
+  1100/54251 done
+  1150/54251 done
+  1200/54251 done
+  1250/54251 done
+  1350/54251 done
+  1400/54251 done
+  1450/54251 done
+  1500/54251 done
+  1550/54251 done
+  1600/54251 done
+  1700/54251 done
+  1750/54251 done
+  1800/54251 done
+  1850/54251 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/06/Screenshot-2026-06-04-at-9.36.01-AM-1024x568.png
+  1900/54251 done
+  1950/54251 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/06/Screenshot-2026-06-09-at-9.21.32-AM.png
+  2050/54251 done
+  2100/54251 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/06/Screenshot-2026-06-24-at-10.26.12-AM-1-1024x573.png
+  2150/54251 done
+  2200/54251 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/06/Screenshot-2026-06-29-at-9.59.54-AM-1.png
+  2250/54251 done
+  2300/54251 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-1.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-2.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-3.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-4.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-5.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-6.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-7.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-8.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-9.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-10.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-11.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-12.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-13.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-14.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-15.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/Screenshot-2026-09-10-at-7.22.09-PM-1-edited-250x300.png
+  2400/54251 done
+  2450/54251 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/09/image-16.png
+  2500/54251 done
+  2550/54251 done
+  2600/54251 done
+  2650/54251 done
+  2750/54251 done
+  2800/54251 done
+  2850/54251 done
+  2900/54251 done
+  2950/54251 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/05/Ogles-Question-1024x576.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/05/Gimenez-1024x576.png
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/05/Fong-1024x576.png
+  3000/54251 done
+blocked non-public image url: https://admin-homeland.house.gov/wp-content/uploads/2026/05/Screenshot-2026-05-28-at-4.21.52-PM.png
+  3050/54251 done
+Stopped. Progress is saved; rerun the same command to continue.
