@@ -1,0 +1,64 @@
+2026-12-05T10:45:18Z  command=text
+Text: 49280 releases to fetch (about 51.3 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/49280 done
+  150/49280 done
+  200/49280 done
+  250/49280 done
+  300/49280 done
+  350/49280 done
+  400/49280 done
+  450/49280 done
+  500/49280 done
+  550/49280 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/04/image001-300x119.png
+  600/49280 done
+  650/49280 done
+  700/49280 done
+  750/49280 done
+  800/49280 done
+  850/49280 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/04/STARTLING-STATS-1-300x169.png
+  950/49280 done
+  1000/49280 done
+  1050/49280 done
+  1150/49280 done
+  1250/49280 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/04/Screenshot-2023-04-26-at-11.11.38-AM-300x121.png
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/04/Screenshot-2023-04-26-at-11.12.19-AM-300x121.png
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/04/Screenshot-2023-04-26-at-11.12.49-AM-300x121.png
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/04/Screenshot-2023-04-26-at-11.13.41-AM-300x121.png
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/04/Screenshot-2023-04-26-at-11.14.02-AM-300x121.png
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/04/Screenshot-2023-04-26-at-11.14.19-AM-300x121.png
+  1350/49280 done
+  1450/49280 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/05/1K0A0213-300x200.jpg
+  1550/49280 done
+  1600/49280 done
+  1650/49280 done
+  1700/49280 done
+  1750/49280 done
+  1800/49280 done
+  1850/49280 done
+  1900/49280 done
+  1950/49280 done
+  2000/49280 done
+  2050/49280 done
+  2100/49280 done
+  2200/49280 done
+  2250/49280 done
+  2300/49280 done
+  2350/49280 done
+  2400/49280 done
+  2450/49280 done
+  2550/49280 done
+  2650/49280 done
+  2700/49280 done
+  2750/49280 done
+  2800/49280 done
+  2850/49280 done
+  2900/49280 done
+  3000/49280 done
+  3050/49280 done
+  3100/49280 done
+Stopped. Progress is saved; rerun the same command to continue.
