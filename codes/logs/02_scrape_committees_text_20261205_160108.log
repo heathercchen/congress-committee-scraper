@@ -1,0 +1,63 @@
+2026-12-05T16:01:08Z  command=text
+Text: 46728 releases to fetch (about 48.7 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/46728 done
+  150/46728 done
+  200/46728 done
+  250/46728 done
+  300/46728 done
+  350/46728 done
+  400/46728 done
+  500/46728 done
+  550/46728 done
+  600/46728 done
+  650/46728 done
+  700/46728 done
+  750/46728 done
+  800/46728 done
+  850/46728 done
+  950/46728 done
+  1000/46728 done
+  1050/46728 done
+  1100/46728 done
+  1150/46728 done
+  1200/46728 done
+  1300/46728 done
+  1350/46728 done
+  1400/46728 done
+  1450/46728 done
+  1500/46728 done
+  1550/46728 done
+  1600/46728 done
+  1650/46728 done
+  1750/46728 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/03/Screenshot-2023-03-10-at-2.46.19-PM-300x120.png
+  1800/46728 done
+  1850/46728 done
+  1900/46728 done
+  1950/46728 done
+  2000/46728 done
+  2100/46728 done
+  2150/46728 done
+  2200/46728 done
+  2250/46728 done
+  2350/46728 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/03/Picture1-300x122.png
+  2400/46728 done
+  2450/46728 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/02/SOTU.png
+  2500/46728 done
+  2550/46728 done
+  2600/46728 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/02/Copy-of-Copy-of-record-breaking-crisis-.png
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/02/Copy-of-record-breaking-crisis-1.png
+  2650/46728 done
+  2750/46728 done
+  2800/46728 done
+  2850/46728 done
+blocked non-public image url: https://homeland8/wp-content/uploads/2023/05/Screenshot-2023-05-01-at-5.15.02-PM-300x124.png
+  2900/46728 done
+  2950/46728 done
+  3050/46728 done
+  3100/46728 done
+Stopped. Progress is saved; rerun the same command to continue.
