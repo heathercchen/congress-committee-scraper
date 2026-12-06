@@ -1,0 +1,61 @@
+2026-12-06T18:20:37Z  command=text
+Text: 37896 releases to fetch (about 39.5 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  100/37896 done
+error while fetching: http://143.228.244.11/wp-content/uploads/2012/12/12-18-12-Fair-Football-Video-Release-OGR-Homepage-Image1.jpg refer: https://oversight.house.gov/release/hgh-why-should-football-fans-care-video-3/
+error while fetching: http://143.228.244.11/wp-content/uploads/2012/12/12-18-12-Fair-Football-Video-Release-OGR-Homepage-Image1.jpg refer: https://oversight.house.gov/release/hgh-why-should-football-fans-care-video-3/
+  150/37896 done
+  200/37896 done
+  250/37896 done
+  300/37896 done
+  350/37896 done
+  400/37896 done
+  450/37896 done
+  650/37896 done
+  750/37896 done
+  800/37896 done
+  850/37896 done
+  900/37896 done
+  950/37896 done
+  1000/37896 done
+  1050/37896 done
+  1100/37896 done
+  1300/37896 done
+  1400/37896 done
+  1450/37896 done
+  1500/37896 done
+  1550/37896 done
+  1600/37896 done
+  1650/37896 done
+  1700/37896 done
+  1750/37896 done
+  1800/37896 done
+  1850/37896 done
+  1900/37896 done
+  1950/37896 done
+  2000/37896 done
+  2050/37896 done
+  2100/37896 done
+  2150/37896 done
+  2200/37896 done
+  2250/37896 done
+  2300/37896 done
+  2350/37896 done
+  2400/37896 done
+  2450/37896 done
+  2500/37896 done
+  2550/37896 done
+  2600/37896 done
+  2650/37896 done
+  2700/37896 done
+  2750/37896 done
+  2800/37896 done
+  2850/37896 done
+  2900/37896 done
+  2950/37896 done
+  3050/37896 done
+  3200/37896 done
+  3250/37896 done
+  3300/37896 done
+  3350/37896 done
+Stopped. Progress is saved; rerun the same command to continue.
