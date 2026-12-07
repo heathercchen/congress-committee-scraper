@@ -1,0 +1,44 @@
+2026-12-07T10:09:21Z  command=text
+Text: 38907 releases to fetch (about 40.5 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/38907 done
+  900/38907 done
+  1100/38907 done
+  1150/38907 done
+  1200/38907 done
+  1250/38907 done
+  1300/38907 done
+  1350/38907 done
+  1400/38907 done
+  1550/38907 done
+  1600/38907 done
+  1650/38907 done
+  1700/38907 done
+  1850/38907 done
+  1900/38907 done
+  1950/38907 done
+  2000/38907 done
+  2050/38907 done
+  2100/38907 done
+  2150/38907 done
+  2200/38907 done
+  2250/38907 done
+  2400/38907 done
+  2450/38907 done
+  2500/38907 done
+  2550/38907 done
+    www.help.senate.gov answered 403; skipping this site from now on
+  2700/38907 done
+  2750/38907 done
+  2800/38907 done
+  2850/38907 done
+  2950/38907 done
+  3000/38907 done
+  3050/38907 done
+  3150/38907 done
+  3200/38907 done
+  3350/38907 done
+  3400/38907 done
+fromstring() returned an invalid string: ...
+  3500/38907 done
+Stopped. Progress is saved; rerun the same command to continue.
