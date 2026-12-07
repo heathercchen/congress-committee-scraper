@@ -40,7 +40,9 @@ One request at a time; at least 3 s (+ random 0-1.5 s) between requests and at l
 obeyed; on 429/503 wait 2 minutes and retry once; on 403 skip that site for good; stop the
 run after 3 blocked press pages in a row.
 
-Written: 2026-11-29. Revised 2026-12-01: at least 10 s between requests to the
+Written: 2026-11-29. Revised 2026-12-07: listings save after every page and resume
+from the next page (a long press page was restarting from page 1 in every run).
+Revised 2026-12-01: at least 10 s between requests to the
 same site, and the text step rotates across sites (Senate Banking refused us after
 many consecutive requests). Revised 2026-11-30: sites that answer 403/429 are saved in
 _meta/blocked_hosts.json and never contacted again in later runs. Revised 2026-11-29: Python <3.14 (lxml build issue on 3.15),
@@ -266,12 +268,14 @@ def committee_attribution(config, committee_info, date_str, collected_date=None)
 
 # ---- CLIPPED FROM scripts/backfill.py lines 48-82 (scrape_all_pages) ----
 # CHANGED: stops when the site blocked us; logs each page; returns a status.
-def scrape_all_pages(name, max_pages, http, scraper_cls):
+def scrape_all_pages(name, max_pages, http, scraper_cls, start_page=1, on_page=None):
     """Page through one press page until empty, repeating, blocked or max_pages.
-    Returns (results, pages, status), status in done / hit_cap / blocked / error."""
+    Returns (results, pages, status), status in done / hit_cap / blocked / error.
+    CHANGED (2026-12-07): can start at a later page, and calls on_page(page, results)
+    after each page so the caller can save progress."""
     all_results, seen_urls = [], set()
     host = urlparse(scraper_cls._get_config(name)["url_base"]).netloc
-    for page in range(1, max_pages + 1):
+    for page in range(start_page, max_pages + 1):
         try:
             results = scraper_cls.run_scraper(name, page)
         except Exception as e:
@@ -286,6 +290,8 @@ def scrape_all_pages(name, max_pages, http, scraper_cls):
             return all_results, page - 1, "done"
         seen_urls |= new_urls
         all_results.extend(results)
+        if on_page:
+            on_page(page, results)
         dates = sorted(str(r["date"]) for r in results if r.get("date"))
         log.info(f"  {name} page {page}: {len(results)} items" + (f", {dates[0]} .. {dates[-1]}" if dates else ""))
     return all_results, max_pages, "hit_cap"
@@ -502,27 +508,38 @@ def cmd_listings(args, http, scraper_cls, configs, committee_map):
     log.info(f"Listings: {len(names)} press pages to do; {len(store.records)} releases stored.")
     blocked_in_row = 0
     for i, name in enumerate(names, 1):
-        log.info(f"[{i}/{len(names)}] {name}  {configs[name]['url_base']}")
-        results, pages, status = scrape_all_pages(name, args.max_pages, http, scraper_cls)
-        stamp, n_new = now_iso(), 0
-        for item in results:
-            date_str = str(item["date"]) if item.get("date") else None
-            if not item.get("url") or (date_str and date_str > str(date.today())):
-                continue
-            # ---- record layout CLIPPED FROM scripts/backfill.py lines 223-235 ----
-            # CHANGED: undated records go to undated.jsonl, not the current month.
-            n_new += store.add({
-                "url": item["url"], "title": item.get("title", ""), "date": date_str,
-                "date_source": "scraper" if date_str else None,
-                "source": item.get("source", ""), "domain": item.get("domain", ""),
-                "scraper": name, "member": None,
-                "committee": committee_attribution(configs[name], committee_map.get(name), date_str),
-                "text": None, "collected_at": stamp, "updated_at": stamp,
-            })
-        store.save()
-        progress[name] = {"status": status, "pages": pages, "items": len(results), "new": n_new, "last_run": stamp}
+        prev = progress.get(name, {})
+        start = prev.get("next_page", 1) if prev.get("status") == "in_progress" else 1
+        log.info(f"[{i}/{len(names)}] {name}  {configs[name]['url_base']}  (from page {start})")
+        stamp, counts = now_iso(), Counter({k: prev.get(k, 0) for k in ("items", "new")} if start > 1 else {})
+
+        def on_page(page, results):
+            # Save after every listing page, so an interrupted run loses at most one page.
+            for item in results:
+                date_str = str(item["date"]) if item.get("date") else None
+                if not item.get("url") or (date_str and date_str > str(date.today())):
+                    continue
+                # ---- record layout CLIPPED FROM scripts/backfill.py lines 223-235 ----
+                # CHANGED: undated records go to undated.jsonl, not the current month.
+                counts["new"] += store.add({
+                    "url": item["url"], "title": item.get("title", ""), "date": date_str,
+                    "date_source": "scraper" if date_str else None,
+                    "source": item.get("source", ""), "domain": item.get("domain", ""),
+                    "scraper": name, "member": None,
+                    "committee": committee_attribution(configs[name], committee_map.get(name), date_str),
+                    "text": None, "collected_at": stamp, "updated_at": stamp,
+                })
+            counts["items"] += len(results)
+            store.save()
+            progress[name] = {"status": "in_progress", "next_page": page + 1, "pages": page,
+                              "items": counts["items"], "new": counts["new"], "last_run": stamp}
+            save_progress(progress)
+
+        _, pages, status = scrape_all_pages(name, args.max_pages, http, scraper_cls, start, on_page)
+        progress[name] = {"status": status, "pages": max(pages, start - 1), "items": counts["items"],
+                          "new": counts["new"], "last_run": stamp}
         save_progress(progress)
-        log.info(f"  -> {status}: {pages} pages, {len(results)} items, {n_new} new")
+        log.info(f"  -> {status}: {progress[name]['pages']} pages, {counts['items']} items, {counts['new']} new")
 
         blocked_in_row = blocked_in_row + 1 if status == "blocked" else 0
         if blocked_in_row >= MAX_BLOCKED_IN_ROW:
