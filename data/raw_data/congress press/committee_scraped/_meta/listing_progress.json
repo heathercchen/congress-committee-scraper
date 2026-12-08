@@ -280,12 +280,25 @@
   "status": "done"
  },
  "hswm_minority": {
-  "items": 3160,
-  "last_run": "2026-12-08T06:22:44Z",
-  "new": 3145,
-  "next_page": 317,
-  "pages": 316,
-  "status": "in_progress"
+  "items": 3618,
+  "last_run": "2026-12-08T10:02:47Z",
+  "new": 3600,
+  "pages": 362,
+  "status": "done"
+ },
+ "hszs_majority": {
+  "items": 1276,
+  "last_run": "2026-12-08T10:38:01Z",
+  "new": 1276,
+  "pages": 68,
+  "status": "done"
+ },
+ "hszs_minority": {
+  "items": 473,
+  "last_run": "2026-12-08T10:49:36Z",
+  "new": 473,
+  "pages": 48,
+  "status": "done"
  },
  "jcse_full": {
   "items": 1707,
@@ -565,6 +578,13 @@
   "last_run": "2026-12-08T06:05:40Z",
   "new": 1004,
   "pages": 101,
+  "status": "done"
+ },
+ "ssva_minority": {
+  "items": 1624,
+  "last_run": "2026-12-08T10:10:38Z",
+  "new": 1609,
+  "pages": 163,
   "status": "done"
  }
 }
