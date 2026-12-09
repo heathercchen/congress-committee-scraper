@@ -1,0 +1,65 @@
+2026-12-09T14:47:15Z  command=text
+Text: 20104 releases to fetch (about 20.9 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  350/20104 done
+  450/20104 done
+  650/20104 done
+  900/20104 done
+  1000/20104 done
+  1200/20104 done
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/09/J.-Smith.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/09/Chairman-Smith-WW-30th.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/09/Will-Cain-Show-Interview-Sept-2026.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/04/Untitled-design-12-1024x576.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/05/Screenshot-2026-04-30-at-10.09.09-AM-1024x572.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/05/Screenshot-2026-05-11-at-1.26.10-PM-1024x713.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/05/image-4.jpeg
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/05/Untitled-design-18-1024x576.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/05/Untitled-design-21-1024x576.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/01/0.00-in-taxes-1024x576.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/01/A.-Smith-1024x585.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/01/image-5.jpg
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/01/image.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/02/Screenshot-2026-02-11-at-12.10.59-PM-1024x580.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/02/JTS-Thumbnail-8-1024x585.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/07/Thumbnails-9-1024x576.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/07/image-9.jpg
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/03/JTS-1024x585.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/03/LaHood-2-1024x585.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/03/image-1024x683.jpeg
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/03/Vern-Thumbnail-3-1024x585.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/03/3C825F52-4C63-413A-BBC9-4CEFDBEA0357-1024x683.jpeg
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/03/A.-Smith-Thumbnail-3-1024x585.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/04/60CC94FF-CE1A-4B2D-AAC5-2FA0DADCC50D-1024x683.jpeg
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/04/70CF74F3-F18D-4EA4-95BC-227FE5827521-1024x683.jpeg
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/04/JTS-Thumbnail-1-2-1024x585.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/04/4F2A4278-2-1024x683.jpg
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/04/JTS-Thumbnail-11-1024x585.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/04/image.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/04/Untitled-design-3-1024x576.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/10/JTS-Thumbnail-1.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2026/10/moran-no-tax-on-tips-BBSS.jpg
+  4450/20104 done
+  4550/20104 done
+  4900/20104 done
+  5000/20104 done
+  5100/20104 done
+  5300/20104 done
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2024/05/2b68296c-bedc-4568-832c-695dad54dcdd.png
+  5500/20104 done
+  5700/20104 done
+  6000/20104 done
+  6050/20104 done
+  6350/20104 done
+  6400/20104 done
+  6700/20104 done
+  6750/20104 done
+  7050/20104 done
+  7100/20104 done
+  7400/20104 done
+  7450/20104 done
+  7750/20104 done
+  7800/20104 done
+  8100/20104 done
+  8150/20104 done
+Stopped. Progress is saved; rerun the same command to continue.
