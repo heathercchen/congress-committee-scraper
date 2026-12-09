@@ -1,0 +1,58 @@
+2026-12-09T00:52:24Z  command=text
+Text: 33135 releases to fetch (about 34.5 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/33135 done
+  100/33135 done
+  250/33135 done
+  300/33135 done
+  400/33135 done
+  450/33135 done
+  500/33135 done
+  550/33135 done
+  600/33135 done
+  650/33135 done
+  700/33135 done
+  1100/33135 done
+  1150/33135 done
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2025/12/JTS-Thumbnail-2-1024x585.png
+  1250/33135 done
+  1300/33135 done
+  1350/33135 done
+  1400/33135 done
+  1450/33135 done
+  1500/33135 done
+  1550/33135 done
+  1950/33135 done
+  2000/33135 done
+  2100/33135 done
+  2150/33135 done
+  2200/33135 done
+  2250/33135 done
+  2300/33135 done
+  2350/33135 done
+  2400/33135 done
+  2800/33135 done
+  2850/33135 done
+  2950/33135 done
+  3000/33135 done
+  3050/33135 done
+  3100/33135 done
+  3150/33135 done
+  3200/33135 done
+  3250/33135 done
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2024/05/Screen-Shot-2018-07-25-at-10.28.46-AM.png
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2024/05/Screen-Shot-2018-07-26-at-2.32.35-PM-1.png
+  3650/33135 done
+  3700/33135 done
+  3800/33135 done
+  3850/33135 done
+  3900/33135 done
+  3950/33135 done
+  4000/33135 done
+  4050/33135 done
+  4100/33135 done
+  4500/33135 done
+  4550/33135 done
+  4650/33135 done
+  4700/33135 done
+Stopped. Progress is saved; rerun the same command to continue.
