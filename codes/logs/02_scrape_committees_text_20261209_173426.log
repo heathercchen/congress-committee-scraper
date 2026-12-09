@@ -1,0 +1,13 @@
+2026-12-09T17:34:26Z  command=text
+Text: 18041 releases to fetch (about 18.8 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  500/18041 done
+  950/18041 done
+  1400/18041 done
+  1850/18041 done
+  2300/18041 done
+  2750/18041 done
+  3200/18041 done
+  4650/18041 done
+  5000/18041 done
+Stopped. Progress is saved; rerun the same command to continue.
