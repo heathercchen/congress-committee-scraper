@@ -1,0 +1,74 @@
+2026-12-09T06:26:20Z  command=text
+Text: 27964 releases to fetch (about 29.1 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  200/27964 done
+  250/27964 done
+  350/27964 done
+  400/27964 done
+  500/27964 done
+  550/27964 done
+  650/27964 done
+  700/27964 done
+  800/27964 done
+  850/27964 done
+  950/27964 done
+  1000/27964 done
+  1100/27964 done
+  1150/27964 done
+  1250/27964 done
+  1300/27964 done
+  1400/27964 done
+  1450/27964 done
+  1550/27964 done
+  1600/27964 done
+  1700/27964 done
+  1750/27964 done
+  1850/27964 done
+  1900/27964 done
+  2000/27964 done
+  2050/27964 done
+  2150/27964 done
+  2200/27964 done
+  2300/27964 done
+  2350/27964 done
+blocked non-public image url: http://a4.sphotos.ak.fbcdn.net/hphotos-ak-ash4/381756_10150432039744422_55018309421_8792870_36791603_n.jpg
+blocked non-public image url: http://a4.sphotos.ak.fbcdn.net/hphotos-ak-ash4/381756_10150432039744422_55018309421_8792870_36791603_n.jpg
+  2450/27964 done
+  2500/27964 done
+  2600/27964 done
+  2650/27964 done
+  2750/27964 done
+  2800/27964 done
+  2900/27964 done
+  2950/27964 done
+  3050/27964 done
+  3100/27964 done
+  3200/27964 done
+  3250/27964 done
+blocked non-public image url: http://a7.sphotos.ak.fbcdn.net/hphotos-ak-snc7/314709_10150290526784422_55018309421_8107475_754825726_n.jpg
+blocked non-public image url: http://a7.sphotos.ak.fbcdn.net/hphotos-ak-snc7/314709_10150290526784422_55018309421_8107475_754825726_n.jpg
+  3350/27964 done
+  3400/27964 done
+  3500/27964 done
+  3600/27964 done
+  3700/27964 done
+  3850/27964 done
+  3950/27964 done
+  4050/27964 done
+  4200/27964 done
+  4300/27964 done
+  4400/27964 done
+  4650/27964 done
+  4700/27964 done
+  4750/27964 done
+  5000/27964 done
+  5050/27964 done
+  5300/27964 done
+  5350/27964 done
+  5400/27964 done
+  5650/27964 done
+  5700/27964 done
+  5800/27964 done
+  5850/27964 done
+  5900/27964 done
+Stopped. Progress is saved; rerun the same command to continue.
