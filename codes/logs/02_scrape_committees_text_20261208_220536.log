@@ -1,0 +1,72 @@
+2026-12-08T22:05:36Z  command=text
+Text: 35740 releases to fetch (about 37.2 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  100/35740 done
+  200/35740 done
+  250/35740 done
+  300/35740 done
+  350/35740 done
+  400/35740 done
+  450/35740 done
+  500/35740 done
+  550/35740 done
+  600/35740 done
+  700/35740 done
+  800/35740 done
+  850/35740 done
+  1000/35740 done
+  1100/35740 done
+  1150/35740 done
+blocked non-public image url: http://a2.sphotos.ak.fbcdn.net/hphotos-ak-ash4/485360_2899701499658_1474036667_40284611_883581569_n.jpg
+blocked non-public image url: http://a2.sphotos.ak.fbcdn.net/hphotos-ak-ash4/485360_2899701499658_1474036667_40284611_883581569_n.jpg
+blocked non-public image url: http://a8.sphotos.ak.fbcdn.net/hphotos-ak-snc7/385684_2899701179650_1474036667_40284610_1344226352_n.jpg
+  1300/35740 done
+  1350/35740 done
+  1400/35740 done
+  1500/35740 done
+  1550/35740 done
+  1600/35740 done
+  1750/35740 done
+  1800/35740 done
+  1850/35740 done
+  1950/35740 done
+  2000/35740 done
+  2050/35740 done
+  2200/35740 done
+  2250/35740 done
+  2300/35740 done
+  2400/35740 done
+  2450/35740 done
+  2500/35740 done
+  2650/35740 done
+  2700/35740 done
+  2750/35740 done
+  2850/35740 done
+  2900/35740 done
+  2950/35740 done
+  3100/35740 done
+  3150/35740 done
+  3200/35740 done
+  3300/35740 done
+  3350/35740 done
+  3400/35740 done
+  3550/35740 done
+  3600/35740 done
+  3650/35740 done
+  3750/35740 done
+  3800/35740 done
+  3850/35740 done
+  4000/35740 done
+  4050/35740 done
+  4100/35740 done
+  4350/35740 done
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2025/11/LaHood-Thumbnail-4-1024x585.png
+  4400/35740 done
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2025/11/Vern-Thumbnail-2-1024x585.png
+  4450/35740 done
+blocked non-public image url: https://admin-waysandmeans.house.gov/wp-content/uploads/2025/10/image001-1-1024x405.jpg
+  4500/35740 done
+  4550/35740 done
+  4600/35740 done
+  4650/35740 done
+Stopped. Progress is saved; rerun the same command to continue.
