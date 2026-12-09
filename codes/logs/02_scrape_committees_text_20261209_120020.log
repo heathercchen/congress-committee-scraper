@@ -1,0 +1,51 @@
+2026-12-09T12:00:20Z  command=text
+Text: 22706 releases to fetch (about 23.7 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/22706 done
+  100/22706 done
+  200/22706 done
+  250/22706 done
+  500/22706 done
+  550/22706 done
+  800/22706 done
+  850/22706 done
+  1100/22706 done
+  1150/22706 done
+  1400/22706 done
+  1450/22706 done
+  1700/22706 done
+  1750/22706 done
+  2000/22706 done
+  2050/22706 done
+  2300/22706 done
+  2350/22706 done
+  2600/22706 done
+  2650/22706 done
+  2900/22706 done
+  2950/22706 done
+  3200/22706 done
+  3250/22706 done
+  3500/22706 done
+  3550/22706 done
+  3800/22706 done
+  3850/22706 done
+  4100/22706 done
+  4150/22706 done
+  4400/22706 done
+  4450/22706 done
+  4700/22706 done
+  4750/22706 done
+  4900/22706 done
+  5000/22706 done
+  6050/22706 done
+  6150/22706 done
+  6250/22706 done
+  6500/22706 done
+  6600/22706 done
+  6700/22706 done
+  6900/22706 done
+  7100/22706 done
+  7300/22706 done
+  7500/22706 done
+  7700/22706 done
+Stopped. Progress is saved; rerun the same command to continue.
