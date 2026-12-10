@@ -1,0 +1,13 @@
+2026-12-10T01:55:17Z  command=text
+Text: 15570 releases to fetch (about 16.2 hours).
+Using requests library for http requests (alternative cloudscraper library is recommended for bypassing Cloudflare protection)
+  50/15570 done
+  100/15570 done
+  300/15570 done
+  750/15570 done
+  1200/15570 done
+  1650/15570 done
+  2100/15570 done
+  2550/15570 done
+  3000/15570 done
+HTTP answers: {200: 341}; blocked by: ['appropriations.house.gov', 'www.agriculture.senate.gov', 'www.appropriations.senate.gov', 'www.banking.senate.gov', 'www.help.senate.gov', 'www.indian.senate.gov', 'www.jec.senate.gov', 'www.rules.senate.gov', 'www.sbc.senate.gov']
